@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Veille Technologique : Les Agents IA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header / Navigation -->
+    <header>
+        <div class="logo">AgentTech</div>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Ouvrir le menu">☰</button>
+        <nav>
+            <ul id="nav-list">
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#definition">Qu'est-ce qu'un agent IA</a></li>
+                <li><a href="#fonctionnement">Fonctionnement</a></li>
+                <li><a href="#types">Types d'agents</a></li>
+                <li><a href="#applications">Applications</a></li>
+                <li><a href="#demo">Démonstration</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Section Accueil -->
+    <section id="accueil" class="hero">
+        <h1>Veille technologique sur les agents d’intelligence artificielle</h1>
+        <p>Découvrez comment les agents IA transforment notre interaction avec la technologie en percevant, décidant et agissant de manière autonome.</p>
+    </section>
+
+    <!-- Section Qu'est-ce qu'un agent IA -->
+    <section id="definition">
+        <h2>Qu'est-ce qu'un agent IA ?</h2>
+        <p class="section-desc">Un agent intelligent est un système capable de percevoir son environnement, de prendre des décisions basées sur ces perceptions, et d'agir pour atteindre un objectif spécifique.</p>
+        
+        <div class="schema-container">
+            <div class="schema-box">Environnement</div>
+            <div class="arrow">→</div>
+            <div class="schema-box">Perception</div>
+            <div class="arrow">→</div>
+            <div class="schema-box">Décision</div>
+            <div class="arrow">→</div>
+            <div class="schema-box">Action</div>
+        </div>
+    </section>
+
+    <!-- Section Fonctionnement -->
+    <section id="fonctionnement" class="bg-light">
+        <h2>Fonctionnement</h2>
+        <div class="cards-container">
+            <div class="card">
+                <h3>1. Perception des données</h3>
+                <p>L'agent collecte des informations via des capteurs, des caméras, des API ou des entrées utilisateur.</p>
+            </div>
+            <div class="card">
+                <h3>2. Analyse</h3>
+                <p>Les données sont traitées et analysées pour comprendre l'état actuel de l'environnement.</p>
+            </div>
+            <div class="card">
+                <h3>3. Prise de décision</h3>
+                <p>L'agent utilise des algorithmes ou des modèles d'IA pour choisir la meilleure action à entreprendre.</p>
+            </div>
+            <div class="card">
+                <h3>4. Action</h3>
+                <p>L'agent exécute l'action choisie via des effecteurs (moteurs, affichage écran, envoi de message).</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Types d'agents IA -->
+    <section id="types">
+        <h2>Types d'agents IA</h2>
+        <div class="cards-container">
+            <div class="card type-card">
+                <h3>Agent simple basé sur des règles</h3>
+                <p>Agit uniquement sur la base de règles "Si-Alors" prédéfinies, sans mémoire du passé.</p>
+            </div>
+            <div class="card type-card">
+                <h3>Agent basé sur un modèle</h3>
+                <p>Possède une représentation interne du monde et peut gérer des environnements partiellement observables.</p>
+            </div>
+            <div class="card type-card">
+                <h3>Agent orienté objectif</h3>
+                <p>Prend des décisions en évaluant quelles actions lui permettront d'atteindre un but précis.</p>
+            </div>
+            <div class="card type-card">
+                <h3>Agent apprenant</h3>
+                <p>Améliore ses performances au fil du temps grâce à l'apprentissage automatique (Machine Learning).</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Applications -->
+    <section id="applications" class="bg-light">
+        <h2>Applications</h2>
+        <div class="cards-container">
+            <div class="card app-card">
+                <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=400&q=80" alt="Assistants virtuels" referrerpolicy="no-referrer">
+                <div class="card-content">
+                    <h3>Assistants virtuels</h3>
+                    <p>Siri, Alexa, Google Assistant qui aident dans les tâches quotidiennes.</p>
+                </div>
+            </div>
+            <div class="card app-card">
+                <img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=400&q=80" alt="Robots autonomes" referrerpolicy="no-referrer">
+                <div class="card-content">
+                    <h3>Robots autonomes</h3>
+                    <p>Aspirateurs robots, voitures autonomes, drones de livraison.</p>
+                </div>
+            </div>
+            <div class="card app-card">
+                <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=400&q=80" alt="Cybersécurité" referrerpolicy="no-referrer">
+                <div class="card-content">
+                    <h3>Cybersécurité</h3>
+                    <p>Agents qui surveillent les réseaux pour détecter et bloquer les menaces en temps réel.</p>
+                </div>
+            </div>
+            <div class="card app-card">
+                <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=400&q=80" alt="Systèmes de recommandation" referrerpolicy="no-referrer">
+                <div class="card-content">
+                    <h3>Systèmes de recommandation</h3>
+                    <p>Algorithmes de Netflix ou Amazon qui suggèrent du contenu personnalisé.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Démonstration -->
+    <section id="demo">
+        <h2>Démonstration : Mini Chatbot</h2>
+        <p class="section-desc">Testez ce petit agent conversationnel basé sur des règles simples.</p>
+        
+        <div class="chatbot-container">
+            <div class="chat-window" id="chat-window">
+                <div class="message bot-message">Bonjour ! Je suis un agent IA simple. Posez-moi une question sur l'IA, les agents, ou dites bonjour !</div>
+            </div>
+            <div class="chat-input">
+                <input type="text" id="user-input" placeholder="Écrivez votre message ici...">
+                <button id="send-btn">Envoyer</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Sources d'information</h3>
+                <ul>
+                    <li><a href="#">Wikipédia - Agent intelligent</a></li>
+                    <li><a href="#">Cours d'Intelligence Artificielle</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Liens utiles</h3>
+                <ul>
+                    <li><a href="#accueil">Retour en haut</a></li>
+                    <li><a href="#demo">Démonstration</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2024 Veille Technologique IA. Tous droits réservés.
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
